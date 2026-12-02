@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="SPELLCHAT_TOGGLE" header="SPELLCHAT">
+        SpellChat_Toggle();
+    </Binding>
+</Bindings>

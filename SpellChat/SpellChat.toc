@@ -1,0 +1,15 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: SpellChat
+## Notes: Configurable spell announcements and spell ranks.
+## Author: Dyremoon
+## Version: 1.3.2
+## SavedVariables: SpellChatDB
+## SavedVariablesPerCharacter: SpellChatCharacterDB
+## IconTexture: Interface\AddOns\SpellChat\Media\Icon
+
+Model.lua
+Client.lua
+Engine.lua
+UI.lua
+Core.lua

@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a SpellChat issue in WoW Forever
+title: "[Bug] "
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: SpellChat version and WoW Forever build
+      description: You can find both using /spellchat diagnostics.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: For an announcement issue, include the spell and rank, trigger, channel, and whether you were grouped or inside an instance.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics or Lua error
+      description: Paste relevant lines from /spellchat diagnostics or the Lua error. Remove names, chat text, and any other details you want to keep private.
+      render: text
